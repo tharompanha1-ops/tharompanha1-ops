@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Rin Tharompanha — RT-CSDevs</title>
+  <desc id="desc">Static midnight digital developer banner for a junior computer science learner in Cambodia, with an orbital monogram.</desc>
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#45E6D0" />
+      <stop offset="100%" stop-color="#8C7CFF" />
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#7185A3" stroke-opacity="0.14" stroke-width="1" />
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="#0B1020" />
+  <rect width="1200" height="360" rx="24" fill="url(#grid)" />
+  <path d="M820 0H1200V360H1050C1014 285 951 227 908 164C874 113 847 58 820 0Z" fill="#121C2C" fill-opacity="0.82" />
+  <path d="M790 0C846 97 881 188 934 252C980 307 1036 339 1115 360" fill="none" stroke="#8C7CFF" stroke-opacity="0.15" stroke-width="2" />
+  <path d="M71 326H1129" fill="none" stroke="#29364B" stroke-width="1" />
+  <rect x="72" y="52" width="4" height="222" rx="2" fill="url(#accent)" />
+  <text x="96" y="72" fill="#9BAABD" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" letter-spacing="2.5">DEVELOPER PROFILE  /  CAMBODIA</text>
+  <text x="96" y="148" fill="#F4F7FB" font-family="'Space Grotesk', Inter, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="1.1">RIN THAROMPANHA</text>
+  <text x="96" y="194" fill="#45E6D0" font-family="'Space Grotesk', Inter, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0.5">RT-CSDevs</text>
+  <circle cx="219" cy="187" r="2.5" fill="#8C7CFF" />
+  <text x="235" y="194" fill="#F4F7FB" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" letter-spacing="0.7">JUNIOR COMPUTER SCIENCE LEARNER  /  JUNIOR SOFTWARE ENGINEER</text>
+  <text x="96" y="239" fill="#D7E0EC" font-family="'Space Grotesk', Inter, Arial, sans-serif" font-size="16">Learning software. Exploring systems. Building step by step.</text>
+  <text x="96" y="294" fill="#9BAABD" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" letter-spacing="1.8">WEB DEVELOPMENT  /  AI  /  ELECTRONICS  /  MATHEMATICS</text>
+  <circle cx="1002" cy="184" r="112" fill="none" stroke="url(#accent)" stroke-opacity="0.76" stroke-width="1.5" />
+  <circle cx="1002" cy="184" r="86" fill="none" stroke="#9BAABD" stroke-opacity="0.28" stroke-width="1" />
+  <circle cx="1002" cy="184" r="58" fill="#0B1020" stroke="#314159" stroke-width="1.2" />
+  <path d="M1002 72V103M1002 265V296M890 184H921M1083 184H1114" fill="none" stroke="url(#accent)" stroke-opacity="0.72" stroke-width="1.5" />
+  <path d="M923 105L945 127M1059 241L1081 263M1081 105L1059 127M945 241L923 263" fill="none" stroke="#9BAABD" stroke-opacity="0.45" stroke-width="1" />
+  <path d="M875 141H910L931 162M1129 226H1094L1073 205" fill="none" stroke="#45E6D0" stroke-opacity="0.72" stroke-width="1.5" />
+  <circle cx="875" cy="141" r="3.5" fill="#45E6D0" />
+  <circle cx="1129" cy="226" r="3.5" fill="#8C7CFF" />
+  <circle cx="1002" cy="72" r="3" fill="#45E6D0" />
+  <circle cx="1114" cy="184" r="3" fill="#8C7CFF" />
+  <text x="1002" y="196" text-anchor="middle" fill="#F4F7FB" font-family="'Space Grotesk', Inter, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="1">RT</text>
+  <text x="1002" y="321" text-anchor="middle" fill="#9BAABD" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="600" letter-spacing="2.2">LEARN  /  BUILD  /  EXPLORE</text>
+</svg>
