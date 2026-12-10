@@ -57,21 +57,24 @@ Two entries were normalized for readability and should be confirmed before publi
 - Add a tool only if you use it or are actively learning it; avoid implying mastery unless that is accurate.
 - The local logos are brand marks sourced from [Simple Icons](https://simpleicons.org/) (CC0 project; individual brand marks may have separate usage guidelines). The Visual Studio Code icon is from the [Microsoft VS Code repository](https://github.com/microsoft/vscode). Brand names and marks remain the property of their owners; display them without implying endorsement.
 - Update `Current focus` and `Learning journey` when your priorities change.
-- Replace the backend placeholder only when there is a real backend technology to list.
+- No backend technology was supplied, so the public README leaves backend tools out; add them only when you use them or are actively learning them.
 - Docs, Slides, Sheets, Word, and Excel are listed as productivity tools; keep, remove, or rename them to match what you use.
 
 ## Adding future projects
 
-The `Selected projects` section includes a commented template. Copy it once per project, paste it outside the HTML comment, and replace every sample value with verified information:
+The published README currently omits an empty projects block because no project details were supplied. When you have a real project to feature, add a `## Selected projects` section between `Toolkit` and `Learning journey`, then duplicate a card for each project:
 
-- A concise description of the project and your contribution.
-- The technologies actually used.
-- A real repository URL.
-- A live demo URL only if one exists; remove that line otherwise.
-- A clear status such as `In progress`, `Complete`, or `Maintained`.
-- An optional preview image stored under `assets/project-previews/` with descriptive alt text.
+```md
+### [Project name](REAL_REPOSITORY_URL)
+One sentence explaining what it does or what you learned.
 
-Do not leave sample URLs such as `example.com` or `username/repository` in a published project entry. The commented template is not shown on GitHub until copied out of the comment.
+- **Stack:** technologies actually used
+- **Status:** In progress / Complete / Maintained
+- **Demo:** [Live demo](REAL_DEMO_URL) — remove this line if none exists
+- **Preview:** ![Descriptive alt text](assets/project-previews/project-name.png) — optional
+```
+
+Replace every sample value with verified information. Do not publish placeholder URLs such as `REAL_REPOSITORY_URL` or `REAL_DEMO_URL`. Only add a preview image after placing it in `assets/project-previews/`.
 
 ## Changing social links
 
